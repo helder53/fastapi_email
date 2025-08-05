@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "signup-email"
+version = "0.1.0"
+description = ""
+authors = ["mh97 <mh97@o2o.kr>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.116.1"
+uvicorn = {extras = ["standard"], version = "^0.35.0"}
+fastapi-mail = "^1.5.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
